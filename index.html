@@ -1,0 +1,79 @@
+
+                        <!DOCTYPE html>
+                        <html lang="en">
+                        <head>
+                            <meta charset="UTF-8">
+                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="style.css">
+                        </head>
+                        <body>
+                            <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ежедневник</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="current-time" id="current-time"></div>
+    
+    <div class="container">
+        <header>
+            <h1>Мой ежедневник</h1>
+            <p class="subtitle">Организуйте свой день с умом</p>
+        </header>
+        
+        <div class="app-container">
+            <div class="calendar-container">
+                <h2 class="section-title">📅 Календарь</h2>
+                <div class="calendar-header">
+                    <div class="month-nav">
+                        <button id="prev-month">&lt;</button>
+                        <div class="current-month" id="current-month">Февраль 2026</div>
+                        <button id="next-month">&gt;</button>
+                    </div>
+                </div>
+                <div class="calendar-grid" id="calendar-grid">
+                    <!-- Календарь будет сгенерирован через JavaScript -->
+                </div>
+            </div>
+            
+            <div class="schedule-container">
+                <h2 class="section-title">📝 Расписание</h2>
+                <div class="schedule-header">
+                    <div class="selected-date" id="selected-date">Среда, 4 февраля 2026</div>
+                </div>
+                
+                <div class="task-form">
+                    <div class="form-group">
+                        <label for="task-time">Время</label>
+                        <div class="time-input">
+                            <div class="form-group">
+                                <input type="time" id="task-time" value="09:00">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="task-description">Описание задачи</label>
+                        <textarea id="task-description" placeholder="Введите описание задачи..."></textarea>
+                    </div>
+                    <button class="add-btn" id="add-task">
+                        <span>+</span> Добавить задачу
+                    </button>
+                </div>
+                
+                <div class="tasks-container" id="tasks-container">
+                    <!-- Задачи будут отображаться здесь -->
+                    <div class="empty-state">
+                        <div>🕗</div>
+                        <p>Нет запланированных задач на этот день</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
